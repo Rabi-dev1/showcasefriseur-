@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 700" preserveAspectRatio="xMidYMid slice">
+  <rect width="600" height="700" fill="#f1eadd"/>
+  <circle cx="300" cy="240" r="170" fill="#e9ece3" opacity="0.8"/>
+  <!-- Kurzer Schnitt mit Bart -->
+  <circle cx="300" cy="255" r="95" fill="#e3bd96"/>
+  <path d="M300 140 C375 140, 408 200, 400 250 C375 200, 345 184, 300 184 C255 184, 225 200, 200 250 C192 200, 225 140, 300 140 Z" fill="#4a4138"/>
+  <path d="M232 290 C235 350, 260 380, 300 380 C340 380, 365 350, 368 290 C368 345, 350 395, 300 395 C250 395, 232 345, 232 290 Z" fill="#4a4138"/>
+  <path d="M150 700 C150 585, 220 525, 300 525 C380 525, 450 585, 450 700 Z" fill="#5f6f52"/>
+</svg>

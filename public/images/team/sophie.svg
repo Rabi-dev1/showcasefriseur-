@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 700" preserveAspectRatio="xMidYMid slice">
+  <rect width="600" height="700" fill="#f6e7de"/>
+  <circle cx="300" cy="240" r="170" fill="#f4eee3" opacity="0.7"/>
+  <!-- Hochgesteckter Dutt -->
+  <circle cx="300" cy="120" r="55" fill="#a3754d"/>
+  <circle cx="300" cy="250" r="92" fill="#ecd0b8"/>
+  <path d="M300 145 C378 145, 412 205, 402 255 C372 205, 342 188, 300 188 C258 188, 228 205, 198 255 C188 205, 222 145, 300 145 Z" fill="#946a45"/>
+  <path d="M255 105 C270 85, 330 85, 345 105" stroke="#7d5836" stroke-width="10" fill="none" stroke-linecap="round"/>
+  <path d="M150 700 C150 580, 220 520, 300 520 C380 520, 450 580, 450 700 Z" fill="#c7b294"/>
+  <circle cx="362" cy="180" r="9" fill="#c57b5c"/>
+</svg>

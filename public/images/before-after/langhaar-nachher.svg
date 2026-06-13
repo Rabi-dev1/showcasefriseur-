@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="lh" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6e604c"/>
+      <stop offset="0.6" stop-color="#9d8d74"/>
+      <stop offset="1" stop-color="#c9b696"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="#f4eee3"/>
+  <g stroke-linecap="round" fill="none">
+    <path d="M200 -40 C160 220, 250 420, 180 640 C140 800, 220 920, 190 1050" stroke="url(#lh)" stroke-width="58"/>
+    <path d="M330 -40 C310 230, 390 440, 325 660 C290 810, 360 930, 330 1050" stroke="url(#lh)" stroke-width="62"/>
+    <path d="M460 -40 C450 240, 530 450, 465 670 C430 820, 495 935, 465 1050" stroke="url(#lh)" stroke-width="58"/>
+    <path d="M590 -40 C585 230, 655 440, 595 660 C565 810, 625 930, 600 1050" stroke="url(#lh)" stroke-width="56"/>
+    <path d="M710 -40 C715 240, 770 450, 720 660 C695 810, 745 930, 725 1050" stroke="url(#lh)" stroke-width="48"/>
+    <path d="M280 180 C255 380, 330 520, 275 720" stroke="#eadfc6" stroke-width="9" opacity="0.8"/>
+    <path d="M540 220 C525 400, 595 560, 545 740" stroke="#eadfc6" stroke-width="8" opacity="0.75"/>
+  </g>
+</svg>

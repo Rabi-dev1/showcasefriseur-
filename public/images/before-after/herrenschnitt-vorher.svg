@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" preserveAspectRatio="xMidYMid slice">
+  <rect width="800" height="1000" fill="#ece5d8"/>
+  <!-- Wuscheliger Kopf von hinten -->
+  <ellipse cx="400" cy="560" rx="230" ry="280" fill="#4a4138"/>
+  <g stroke="#3c352d" stroke-width="16" stroke-linecap="round" fill="none">
+    <path d="M250 330 C220 280, 260 240, 300 270"/>
+    <path d="M340 290 C330 230, 390 220, 400 270"/>
+    <path d="M450 280 C470 220, 530 240, 520 290"/>
+    <path d="M560 330 C600 290, 630 330, 590 370"/>
+    <path d="M210 430 C160 410, 160 470, 205 480"/>
+    <path d="M600 440 C650 420, 655 480, 605 490"/>
+    <path d="M250 640 C200 660, 210 710, 260 700"/>
+    <path d="M560 650 C610 670, 600 720, 550 710"/>
+  </g>
+  <g stroke="#5c5247" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.8">
+    <path d="M300 400 C290 480, 320 540, 300 620"/>
+    <path d="M400 380 C395 470, 420 550, 400 640"/>
+    <path d="M500 400 C510 480, 480 550, 505 630"/>
+  </g>
+  <rect width="800" height="1000" fill="#8d857a" opacity="0.07"/>
+</svg>

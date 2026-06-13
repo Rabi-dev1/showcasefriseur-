@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3c352d"/>
+      <stop offset="0.6" stop-color="#4a4138"/>
+      <stop offset="1" stop-color="#8d857a"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="#f4eee3"/>
+  <!-- Sauberer Fade von hinten -->
+  <path d="M400 280 C540 280, 620 380, 620 540 C620 700, 560 820, 400 820 C240 820, 180 700, 180 540 C180 380, 260 280, 400 280 Z" fill="url(#fade)"/>
+  <path d="M400 280 C540 280, 620 380, 620 480 L180 480 C180 380, 260 280, 400 280 Z" fill="#332d26"/>
+  <g stroke="#5c5247" stroke-width="6" stroke-linecap="round" fill="none" opacity="0.7">
+    <path d="M300 330 C320 360, 330 400, 325 440"/>
+    <path d="M400 320 C405 360, 408 410, 405 450"/>
+    <path d="M500 330 C485 360, 475 400, 480 440"/>
+  </g>
+  <ellipse cx="400" cy="860" rx="190" ry="22" fill="#c7b294" opacity="0.45"/>
+</svg>

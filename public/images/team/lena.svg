@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 700" preserveAspectRatio="xMidYMid slice">
+  <rect width="600" height="700" fill="#d4dac9"/>
+  <circle cx="300" cy="240" r="170" fill="#e9ece3" opacity="0.7"/>
+  <!-- Langes gewelltes Haar -->
+  <path d="M300 110 C400 110, 450 190, 450 290 C450 420, 480 520, 460 620 L140 620 C120 520, 150 420, 150 290 C150 190, 200 110, 300 110 Z" fill="#8a6a4f"/>
+  <circle cx="300" cy="250" r="92" fill="#e8cdb4"/>
+  <path d="M300 130 C380 130, 410 200, 400 240 C360 200, 330 185, 300 185 C270 185, 240 200, 200 240 C190 200, 220 130, 300 130 Z" fill="#7a5c43"/>
+  <!-- Schultern -->
+  <path d="M150 700 C150 580, 220 520, 300 520 C380 520, 450 580, 450 700 Z" fill="#c57b5c"/>
+  <path d="M170 360 C160 470, 175 560, 200 640 M430 360 C440 470, 425 560, 400 640" stroke="#7a5c43" stroke-width="38" fill="none" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1100" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e7dcc9"/>
+      <stop offset="0.5" stop-color="#d9c9af"/>
+      <stop offset="1" stop-color="#c7b294"/>
+    </linearGradient>
+    <linearGradient id="hair" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8f5239"/>
+      <stop offset="0.55" stop-color="#ad6749"/>
+      <stop offset="1" stop-color="#e0b29c"/>
+    </linearGradient>
+    <linearGradient id="hair2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5c564d"/>
+      <stop offset="1" stop-color="#c7b294"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="1100" fill="url(#bg)"/>
+  <circle cx="1230" cy="330" r="290" fill="#f1eadd" opacity="0.55"/>
+  <circle cx="380" cy="820" r="360" fill="#b7c2aa" opacity="0.28"/>
+  <circle cx="180" cy="180" r="140" fill="#e9ece3" opacity="0.5"/>
+  <g opacity="0.85">
+    <path d="M1060 180 C1010 380, 1110 520, 1040 760 C1000 900, 1060 1010, 1030 1100" stroke="url(#hair)" stroke-width="46" fill="none" stroke-linecap="round"/>
+    <path d="M1150 150 C1120 360, 1210 540, 1140 780 C1100 920, 1160 1020, 1135 1100" stroke="url(#hair)" stroke-width="38" fill="none" stroke-linecap="round" opacity="0.9"/>
+    <path d="M1245 175 C1230 370, 1310 560, 1245 790 C1210 930, 1260 1030, 1240 1100" stroke="url(#hair2)" stroke-width="32" fill="none" stroke-linecap="round" opacity="0.8"/>
+    <path d="M975 220 C935 400, 1020 560, 955 780 C920 910, 965 1020, 945 1100" stroke="url(#hair2)" stroke-width="28" fill="none" stroke-linecap="round" opacity="0.7"/>
+    <path d="M1335 210 C1330 390, 1400 580, 1340 800 C1310 930, 1350 1030, 1335 1100" stroke="url(#hair)" stroke-width="26" fill="none" stroke-linecap="round" opacity="0.65"/>
+  </g>
+  <circle cx="1150" cy="120" r="190" fill="#f4eee3" opacity="0.9"/>
+  <circle cx="1150" cy="120" r="190" fill="none" stroke="#c7b294" stroke-width="3" opacity="0.6"/>
+</svg>
