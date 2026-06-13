@@ -1,31 +1,60 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1100" preserveAspectRatio="xMidYMid slice">
+  <!--
+    Platzhalter für ein echtes Salonfoto (warmes Licht, Menschen, Details).
+    Beim Austausch: gleiche Datei einfach durch ein optimiertes Foto
+    (hero.jpg/webp) ersetzen und den Pfad in src/app/page.tsx anpassen.
+  -->
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#e7dcc9"/>
-      <stop offset="0.5" stop-color="#d9c9af"/>
-      <stop offset="1" stop-color="#c7b294"/>
+      <stop offset="0" stop-color="#f3e0c2"/>
+      <stop offset="0.5" stop-color="#e3bf90"/>
+      <stop offset="1" stop-color="#c98f5c"/>
     </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.45" r="0.6">
+      <stop offset="0" stop-color="#ffe9bd" stop-opacity="0.95"/>
+      <stop offset="0.55" stop-color="#f3cf94" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#f3cf94" stop-opacity="0"/>
+    </radialGradient>
     <linearGradient id="hair" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#8f5239"/>
-      <stop offset="0.55" stop-color="#ad6749"/>
-      <stop offset="1" stop-color="#e0b29c"/>
+      <stop offset="0" stop-color="#6e4526"/>
+      <stop offset="0.55" stop-color="#a4612f"/>
+      <stop offset="1" stop-color="#dca964"/>
     </linearGradient>
     <linearGradient id="hair2" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#5c564d"/>
-      <stop offset="1" stop-color="#c7b294"/>
+      <stop offset="0" stop-color="#93482a"/>
+      <stop offset="1" stop-color="#e0b88a"/>
     </linearGradient>
   </defs>
   <rect width="1600" height="1100" fill="url(#bg)"/>
-  <circle cx="1230" cy="330" r="290" fill="#f1eadd" opacity="0.55"/>
-  <circle cx="380" cy="820" r="360" fill="#b7c2aa" opacity="0.28"/>
-  <circle cx="180" cy="180" r="140" fill="#e9ece3" opacity="0.5"/>
-  <g opacity="0.85">
-    <path d="M1060 180 C1010 380, 1110 520, 1040 760 C1000 900, 1060 1010, 1030 1100" stroke="url(#hair)" stroke-width="46" fill="none" stroke-linecap="round"/>
-    <path d="M1150 150 C1120 360, 1210 540, 1140 780 C1100 920, 1160 1020, 1135 1100" stroke="url(#hair)" stroke-width="38" fill="none" stroke-linecap="round" opacity="0.9"/>
-    <path d="M1245 175 C1230 370, 1310 560, 1245 790 C1210 930, 1260 1030, 1240 1100" stroke="url(#hair2)" stroke-width="32" fill="none" stroke-linecap="round" opacity="0.8"/>
-    <path d="M975 220 C935 400, 1020 560, 955 780 C920 910, 965 1020, 945 1100" stroke="url(#hair2)" stroke-width="28" fill="none" stroke-linecap="round" opacity="0.7"/>
-    <path d="M1335 210 C1330 390, 1400 580, 1340 800 C1310 930, 1350 1030, 1335 1100" stroke="url(#hair)" stroke-width="26" fill="none" stroke-linecap="round" opacity="0.65"/>
+
+  <!-- Warme Hängelampen mit Lichtschein -->
+  <g stroke="#7a5a36" stroke-width="5">
+    <line x1="1120" y1="0" x2="1120" y2="115"/>
+    <line x1="1370" y1="0" x2="1370" y2="85"/>
   </g>
-  <circle cx="1150" cy="120" r="190" fill="#f4eee3" opacity="0.9"/>
-  <circle cx="1150" cy="120" r="190" fill="none" stroke="#c7b294" stroke-width="3" opacity="0.6"/>
+  <path d="M1085 115 a35 35 0 0 1 70 0 z" fill="#b15a33" transform="rotate(180,1120,133)"/>
+  <path d="M1335 85 a35 35 0 0 1 70 0 z" fill="#b15a33" transform="rotate(180,1370,103)"/>
+  <circle cx="1120" cy="175" r="200" fill="url(#glow)"/>
+  <circle cx="1370" cy="150" r="160" fill="url(#glow)"/>
+
+  <circle cx="360" cy="840" r="360" fill="#d2a24c" opacity="0.18"/>
+  <circle cx="170" cy="190" r="140" fill="#f8ecd6" opacity="0.55"/>
+
+  <!-- Fließendes Haar in Karamell- und Rosttönen -->
+  <g opacity="0.9">
+    <path d="M1060 220 C1010 410, 1110 540, 1040 770 C1000 905, 1060 1015, 1030 1100" stroke="url(#hair)" stroke-width="46" fill="none" stroke-linecap="round"/>
+    <path d="M1150 195 C1120 390, 1210 555, 1140 790 C1100 925, 1160 1025, 1135 1100" stroke="url(#hair)" stroke-width="38" fill="none" stroke-linecap="round" opacity="0.92"/>
+    <path d="M1245 215 C1230 395, 1310 575, 1245 800 C1210 935, 1260 1035, 1240 1100" stroke="url(#hair2)" stroke-width="32" fill="none" stroke-linecap="round" opacity="0.85"/>
+    <path d="M975 255 C935 425, 1020 575, 955 790 C920 915, 965 1025, 945 1100" stroke="url(#hair2)" stroke-width="28" fill="none" stroke-linecap="round" opacity="0.75"/>
+    <path d="M1335 245 C1330 410, 1400 590, 1340 810 C1310 935, 1350 1035, 1335 1100" stroke="url(#hair)" stroke-width="26" fill="none" stroke-linecap="round" opacity="0.7"/>
+  </g>
+
+  <!-- Frischer Kaffee als warmes Detail -->
+  <g transform="translate(290,870)">
+    <ellipse cx="0" cy="84" rx="92" ry="14" fill="#9a6b3a" opacity="0.3"/>
+    <path d="M-58 0 C-58 52, -28 80, 0 80 C28 80, 58 52, 58 0 Z" fill="#fdf6e9"/>
+    <path d="M58 8 C92 8, 92 48, 56 52" fill="none" stroke="#fdf6e9" stroke-width="11" stroke-linecap="round"/>
+    <ellipse cx="0" cy="2" rx="56" ry="10" fill="#8a5d33"/>
+    <path d="M-16 -22 C-22 -40, -8 -46, -12 -64 M14 -22 C8 -40, 22 -46, 18 -64" stroke="#e0b88a" stroke-width="7" fill="none" stroke-linecap="round" opacity="0.85"/>
+  </g>
 </svg>

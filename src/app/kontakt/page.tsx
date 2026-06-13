@@ -8,11 +8,12 @@ import { CallButton, WhatsAppButton } from "@/components/cta";
 import { kontaktFaqs } from "@/lib/faqs";
 import { breadcrumbSchema, faqSchema } from "@/lib/schema";
 import { buildMetadata } from "@/lib/seo";
+import { site } from "@/lib/site";
 
 export const metadata: Metadata = buildMetadata({
   title: "Kontakt & Anfahrt – Friseur in der Bielefelder Altstadt",
   description:
-    "So erreichst du HAARWERK in Bielefeld: Musterstraße 24, 33602 Bielefeld – Telefon, WhatsApp, Kontaktformular, Öffnungszeiten und Anfahrt mit Karte. Wir antworten meist am selben Tag.",
+    `So erreichst du ${site.name} in ${site.address.city}: ${site.address.street}, ${site.address.zip} ${site.address.city} – Telefon, WhatsApp, Kontaktformular, Öffnungszeiten und Anfahrt mit Karte. Wir antworten meist am selben Tag.`,
   path: "/kontakt",
 });
 

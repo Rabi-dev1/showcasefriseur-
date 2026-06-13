@@ -46,7 +46,7 @@ export default function Header() {
           ))}
           <Link
             href="/#termin"
-            className="inline-flex items-center gap-2 rounded-full bg-olive-700 px-5 py-2.5 text-sm font-medium text-cream transition-colors hover:bg-olive-900"
+            className="inline-flex items-center gap-2 rounded-full bg-terra-600 px-5 py-2.5 text-sm font-medium text-cream transition-colors hover:bg-terra-700"
           >
             <CalendarIcon className="h-4 w-4" />
             Termin buchen
@@ -100,7 +100,7 @@ export default function Header() {
           <Link
             href="/#termin"
             onClick={() => setOpen(false)}
-            className="mt-4 flex min-h-12 w-full items-center justify-center gap-2 rounded-full bg-olive-700 px-6 py-3.5 text-base font-medium text-cream"
+            className="mt-4 flex min-h-12 w-full items-center justify-center gap-2 rounded-full bg-terra-600 px-6 py-3.5 text-base font-medium text-cream"
           >
             <CalendarIcon className="h-5 w-5" />
             Termin online buchen

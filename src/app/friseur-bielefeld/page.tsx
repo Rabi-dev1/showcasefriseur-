@@ -8,6 +8,7 @@ import { BookButton, CallButton } from "@/components/cta";
 import type { Faq } from "@/lib/faqs";
 import { breadcrumbSchema, faqSchema } from "@/lib/schema";
 import { buildMetadata } from "@/lib/seo";
+import { site } from "@/lib/site";
 
 export const metadata: Metadata = buildMetadata({
   title: "Friseur Bielefeld – Dein Premium-Salon in der Altstadt | HAARWERK",
@@ -35,7 +36,7 @@ const faqs: Faq[] = [
   {
     question: "Liegt der Salon zentral? Wie komme ich hin?",
     answer:
-      "Ja, wir sind mitten in der Bielefelder Altstadt: Musterstraße 24, zwischen Altem Markt und Jahnplatz. Mit der Stadtbahn steigst du am Jahnplatz aus und bist in 4 Minuten da. Mit dem Auto parkst du am besten im Parkhaus Kesselbrink, etwa 3 Gehminuten entfernt.",
+      `Ja, wir sind mitten in der Bielefelder Altstadt: ${site.address.street}, zwischen Altem Markt und Jahnplatz. Mit der Stadtbahn steigst du am Jahnplatz aus und bist in 4 Minuten da. Mit dem Auto parkst du am besten im Parkhaus Kesselbrink, etwa 3 Gehminuten entfernt.`,
   },
   {
     question: "Schneidet ihr Damen und Herren?",
@@ -63,7 +64,7 @@ export default function FriseurBielefeldPage() {
         <p className="mt-5 text-lg leading-relaxed text-warmgray-700">
           Du suchst einen Friseur in Bielefeld, bei dem du dich nicht wie eine
           Nummer fühlst? Dann bist du bei HAARWERK richtig. Seit 2017 schneiden,
-          färben und stylen wir in der Musterstraße 24 – nur wenige Minuten vom
+          färben und stylen wir in der {site.address.street} – nur wenige Minuten vom
           Alten Markt entfernt. Ohne Fließband-Gefühl, ohne Aufschwatzen, dafür
           mit ehrlicher Beratung und einem Ergebnis, das auch zuhause noch sitzt.
         </p>
@@ -127,7 +128,7 @@ export default function FriseurBielefeldPage() {
             Zentral gelegen: 4 Minuten vom Jahnplatz
           </h2>
           <p className="mt-4 leading-relaxed text-warmgray-700">
-            Unser Salon liegt in der Musterstraße 24, mitten in der Bielefelder
+            Unser Salon liegt in der {site.address.street}, mitten in der Bielefelder
             Altstadt. Wenn du mit der Stadtbahn kommst, steigst du am Jahnplatz
             aus und bist in vier Minuten bei uns. Autofahrer:innen parken am
             entspanntesten im Parkhaus am Kesselbrink – von dort sind es etwa
@@ -152,7 +153,7 @@ export default function FriseurBielefeldPage() {
             <Link href="/#termin" className="underline hover:text-terra-600">Online-Terminbuchung</Link>:
             Leistung wählen, Wunsch-Stylist:in aussuchen, freien Slot anklicken
             – fertig in unter einer Minute, auch sonntagabends auf dem Sofa.
-            Wer lieber spricht, ruft uns unter 0521 448 82 10 an. Und für alle
+            Wer lieber spricht, ruft uns unter {site.phoneDisplay} an. Und für alle
             Zwischendurch-Fragen („Schafft ihr morgen noch einen Pony-Schnitt?“)
             sind wir per WhatsApp erreichbar – meist mit Antwort innerhalb von
             30 Minuten.

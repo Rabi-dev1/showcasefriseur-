@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Cormorant_Garamond, Inter } from "next/font/google";
+import { Fraunces, Nunito_Sans } from "next/font/google";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import StickyCta from "@/components/StickyCta";
@@ -9,16 +9,22 @@ import { hairSalonSchema } from "@/lib/schema";
 import { site } from "@/lib/site";
 import "./globals.css";
 
-const cormorant = Cormorant_Garamond({
+/*
+ * Fraunces: weiche, warme Serifenschrift für Headlines – Premium,
+ * aber nahbar statt kühl. Nunito Sans: runde, sehr gut lesbare
+ * Sans-Serif für Fließtext und UI.
+ */
+const fraunces = Fraunces({
   subsets: ["latin"],
   weight: ["500", "600", "700"],
-  variable: "--font-cormorant",
+  variable: "--font-display",
   display: "swap",
 });
 
-const inter = Inter({
+const nunitoSans = Nunito_Sans({
   subsets: ["latin"],
-  variable: "--font-inter",
+  weight: ["400", "600", "700"],
+  variable: "--font-body",
   display: "swap",
 });
 
@@ -52,7 +58,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#faf6ef",
+  themeColor: "#faf3e8",
   width: "device-width",
   initialScale: 1,
 };
@@ -61,7 +67,7 @@ export default function RootLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="de" className={`${cormorant.variable} ${inter.variable}`}>
+    <html lang="de" className={`${fraunces.variable} ${nunitoSans.variable}`}>
       <body>
         <JsonLd data={hairSalonSchema()} />
         <Header />

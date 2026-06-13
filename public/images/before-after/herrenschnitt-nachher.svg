@@ -6,7 +6,7 @@
       <stop offset="1" stop-color="#8d857a"/>
     </linearGradient>
   </defs>
-  <rect width="800" height="1000" fill="#f4eee3"/>
+  <rect width="800" height="1000" fill="#f7ecda"/>
   <!-- Sauberer Fade von hinten -->
   <path d="M400 280 C540 280, 620 380, 620 540 C620 700, 560 820, 400 820 C240 820, 180 700, 180 540 C180 380, 260 280, 400 280 Z" fill="url(#fade)"/>
   <path d="M400 280 C540 280, 620 380, 620 480 L180 480 C180 380, 260 280, 400 280 Z" fill="#332d26"/>

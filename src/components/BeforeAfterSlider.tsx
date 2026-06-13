@@ -16,29 +16,29 @@ const cases: BeforeAfterCase[] = [
     id: "balayage",
     label: "Balayage",
     description: "Von flachem Braun zu sonnengeküssten Verläufen",
-    before: "/images/before-after/balayage-vorher.svg",
-    after: "/images/before-after/balayage-nachher.svg",
+    before: "/images/before-after/balayage-vorher.jpg",
+    after: "/images/before-after/balayage-nachher.jpg",
   },
   {
     id: "farbkorrektur",
     label: "Farbkorrektur",
     description: "Gelbstich raus, gleichmäßiges Beige-Blond rein",
-    before: "/images/before-after/farbkorrektur-vorher.svg",
-    after: "/images/before-after/farbkorrektur-nachher.svg",
+    before: "/images/before-after/farbkorrektur-vorher.jpg",
+    after: "/images/before-after/farbkorrektur-nachher.jpg",
   },
   {
     id: "herrenschnitt",
     label: "Herrenhaarschnitt",
     description: "Vom Wildwuchs zum präzisen Fade",
-    before: "/images/before-after/herrenschnitt-vorher.svg",
-    after: "/images/before-after/herrenschnitt-nachher.svg",
+    before: "/images/before-after/herrenschnitt-vorher.jpg",
+    after: "/images/before-after/herrenschnitt-nachher.jpg",
   },
   {
     id: "langhaar",
     label: "Langhaar-Styling",
     description: "Mehr Schwung, Glanz und gesunde Spitzen",
-    before: "/images/before-after/langhaar-vorher.svg",
-    after: "/images/before-after/langhaar-nachher.svg",
+    before: "/images/before-after/langhaar-vorher.jpg",
+    after: "/images/before-after/langhaar-nachher.jpg",
   },
 ];
 
@@ -84,7 +84,7 @@ function Slider({ item }: { item: BeforeAfterCase }) {
         <span className="absolute left-3 top-3 rounded-full bg-ink/70 px-3 py-1 text-xs font-medium text-cream">
           Vorher
         </span>
-        <span className="absolute right-3 top-3 rounded-full bg-olive-700/85 px-3 py-1 text-xs font-medium text-cream">
+        <span className="absolute right-3 top-3 rounded-full bg-terra-600/85 px-3 py-1 text-xs font-medium text-cream">
           Nachher
         </span>
 
@@ -123,7 +123,7 @@ export default function BeforeAfterSlider() {
             onClick={() => setActive(item)}
             className={`min-h-11 rounded-full px-5 py-2.5 text-sm font-medium transition-colors ${
               active.id === item.id
-                ? "bg-olive-700 text-cream"
+                ? "bg-terra-600 text-cream"
                 : "bg-sand-100 text-ink hover:bg-sand-200"
             }`}
           >

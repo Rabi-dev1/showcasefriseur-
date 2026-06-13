@@ -1,3 +1,5 @@
+import { site } from "./site";
+
 export type Faq = {
   question: string;
   answer: string;
@@ -17,7 +19,7 @@ export const homeFaqs: Faq[] = [
   {
     question: "Gibt es Parkplätze in der Nähe?",
     answer:
-      "Ja – das Parkhaus am Kesselbrink ist nur etwa 3 Gehminuten entfernt, alternativ findest du Kurzzeitparkplätze direkt in der Musterstraße. Mit der Stadtbahn erreichst du uns über die Haltestelle Jahnplatz in 4 Minuten zu Fuß.",
+      `Ja – das Parkhaus am Kesselbrink ist nur etwa 3 Gehminuten entfernt, alternativ findest du Kurzzeitparkplätze direkt in der ${site.address.street.split(" ")[0]}. Mit der Stadtbahn erreichst du uns über die Haltestelle Jahnplatz in 4 Minuten zu Fuß.`,
   },
   {
     question: "Kann ich Termine online verschieben oder absagen?",
@@ -40,7 +42,7 @@ export const kontaktFaqs: Faq[] = [
   {
     question: "Wo finde ich euch genau?",
     answer:
-      "Du findest uns in der Musterstraße 24 in der Bielefelder Altstadt – nur wenige Gehminuten vom Alten Markt und vom Jahnplatz entfernt, gegenüber der kleinen Buchhandlung.",
+      `Du findest uns in der ${site.address.street} in der Bielefelder Altstadt – nur wenige Gehminuten vom Alten Markt und vom Jahnplatz entfernt, gegenüber der kleinen Buchhandlung.`,
   },
   {
     question: "Wie schnell antwortet ihr auf Anfragen?",

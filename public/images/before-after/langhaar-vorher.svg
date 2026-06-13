@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" preserveAspectRatio="xMidYMid slice">
-  <rect width="800" height="1000" fill="#ece5d8"/>
+  <rect width="800" height="1000" fill="#efe2cd"/>
   <g stroke-linecap="round" fill="none" stroke="#7a6a55">
     <path d="M200 -40 L195 1050" stroke-width="50"/>
     <path d="M330 -40 L328 1050" stroke-width="56" stroke="#6e604c"/>

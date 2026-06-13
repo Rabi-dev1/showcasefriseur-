@@ -20,7 +20,7 @@ export default function OgImage() {
           flexDirection: "column",
           alignItems: "center",
           justifyContent: "center",
-          background: "linear-gradient(135deg, #faf6ef 0%, #e7dcc9 60%, #d4dac9 100%)",
+          background: "linear-gradient(135deg, #faf3e8 0%, #ecd9b8 55%, #ddbd92 100%)",
           fontFamily: "serif",
         }}
       >
@@ -29,7 +29,7 @@ export default function OgImage() {
             display: "flex",
             alignItems: "center",
             gap: 18,
-            color: "#ad6749",
+            color: "#b15a33",
             fontSize: 28,
             letterSpacing: 6,
             textTransform: "uppercase",
@@ -42,7 +42,7 @@ export default function OgImage() {
             marginTop: 18,
             fontSize: 132,
             fontWeight: 700,
-            color: "#3a4230",
+            color: "#463524",
             letterSpacing: 10,
           }}
         >
@@ -52,7 +52,7 @@ export default function OgImage() {
           style={{
             marginTop: 22,
             fontSize: 34,
-            color: "#5c564d",
+            color: "#5c4c3b",
           }}
         >
           Deine Auszeit vom Alltag – Balayage · Schnitt · Farbe
@@ -64,8 +64,8 @@ export default function OgImage() {
             alignItems: "center",
             padding: "16px 42px",
             borderRadius: 999,
-            background: "#4f5a40",
-            color: "#faf6ef",
+            background: "#b15a33",
+            color: "#faf3e8",
             fontSize: 30,
           }}
         >

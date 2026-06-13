@@ -41,14 +41,14 @@ export default function CookieBanner() {
         <button
           type="button"
           onClick={() => decide("all")}
-          className="min-h-12 flex-1 rounded-full bg-olive-700 px-5 text-sm font-medium text-cream hover:bg-olive-900"
+          className="min-h-12 flex-1 rounded-full bg-terra-600 px-5 text-sm font-medium text-cream hover:bg-terra-700"
         >
           Alle akzeptieren
         </button>
         <button
           type="button"
           onClick={() => decide("essential")}
-          className="min-h-12 flex-1 rounded-full border border-olive-700/30 px-5 text-sm font-medium text-olive-900 hover:bg-sand-100"
+          className="min-h-12 flex-1 rounded-full border border-terra-600/35 px-5 text-sm font-medium text-olive-900 hover:bg-sand-100"
         >
           Nur notwendige
         </button>

@@ -13,7 +13,7 @@ export default function StickyCta() {
       <div className="mx-auto flex max-w-md items-stretch gap-2">
         <a
           href={`tel:${site.phone}`}
-          className="flex min-h-12 flex-1 items-center justify-center gap-2 rounded-full border border-olive-700/25 bg-cream text-sm font-medium text-olive-900"
+          className="flex min-h-12 flex-1 items-center justify-center gap-2 rounded-full border border-terra-600/30 bg-cream text-sm font-medium text-olive-900"
         >
           <PhoneIcon className="h-4 w-4" />
           Anrufen
@@ -29,7 +29,7 @@ export default function StickyCta() {
         </a>
         <Link
           href="/#termin"
-          className="flex min-h-12 flex-[1.4] items-center justify-center gap-2 rounded-full bg-olive-700 text-sm font-medium text-cream"
+          className="flex min-h-12 flex-[1.4] items-center justify-center gap-2 rounded-full bg-terra-600 text-sm font-medium text-cream"
         >
           <CalendarIcon className="h-4 w-4" />
           Termin buchen

@@ -1,38 +1,50 @@
 @import "tailwindcss";
 
 @theme {
-  /* Warme, ruhige Palette: Creme, Sand, Salbei, Olive, Terracotta */
-  --color-cream: #faf6ef;
-  --color-cream-dark: #f4eee3;
+  /*
+   * Warmer Premium-Look: weiche Erdtöne mit Karamell-, Gold- und
+   * Terracotta-Akzenten. Alle Farbwerte zentral hier editierbar.
+   */
+  --color-cream: #faf3e8;
+  --color-cream-dark: #f4e8d5;
 
-  --color-sand-100: #f1eadd;
-  --color-sand-200: #e7dcc9;
-  --color-sand-300: #d9c9af;
-  --color-sand-400: #c7b294;
+  --color-sand-100: #f3e5cf;
+  --color-sand-200: #e9d3b2;
+  --color-sand-300: #d9ba8d;
+  --color-sand-400: #c69e66;
 
-  --color-sage-100: #e9ece3;
-  --color-sage-200: #d4dac9;
-  --color-sage-300: #b7c2aa;
-  --color-sage-500: #8a9a7c;
-  --color-sage-700: #5f6f52;
+  /* Karamell & Gold – neue Wärme-Akzente */
+  --color-caramel-400: #c08c54;
+  --color-caramel-600: #9a6b3a;
+  --color-gold-400: #d2a24c;
 
-  --color-olive-700: #4f5a40;
-  --color-olive-900: #3a4230;
+  /* Salbei, leicht ins Warme gezogen */
+  --color-sage-100: #edeadb;
+  --color-sage-200: #dcd7bd;
+  --color-sage-300: #c3c09e;
+  --color-sage-500: #8f9b6f;
+  --color-sage-700: #6b7350;
 
-  --color-terra-100: #f6e7de;
-  --color-terra-300: #e0b29c;
-  --color-terra-500: #c57b5c;
-  --color-terra-600: #ad6749;
-  --color-terra-700: #8f5239;
+  /* Ehemals Olive – jetzt warmes Espresso-Braun für Headlines & Text */
+  --color-olive-700: #5e4b36;
+  --color-olive-900: #463524;
 
-  --color-warmgray-300: #cfc9c0;
-  --color-warmgray-500: #8d857a;
-  --color-warmgray-700: #5c564d;
+  /* Terracotta & Rost – Herzstück der CTAs */
+  --color-terra-100: #f8e4d4;
+  --color-terra-300: #e3a983;
+  --color-terra-500: #c96f45;
+  --color-terra-600: #b15a33;
+  --color-terra-700: #93482a;
 
-  --color-ink: #38332c;
+  /* Warme Graubraun-Töne für Fließtext */
+  --color-warmgray-300: #d3c6b5;
+  --color-warmgray-500: #877560;
+  --color-warmgray-700: #5c4c3b;
 
-  --font-serif: var(--font-cormorant), Georgia, "Times New Roman", serif;
-  --font-sans: var(--font-inter), system-ui, -apple-system, sans-serif;
+  --color-ink: #3b2f23;
+
+  --font-serif: var(--font-display), Georgia, "Times New Roman", serif;
+  --font-sans: var(--font-body), system-ui, -apple-system, sans-serif;
 }
 
 html {
@@ -55,14 +67,26 @@ h3,
   font-family: var(--font-serif);
 }
 
-/* Sanfter Fokus-Stil passend zur Palette */
+/* Sanfter Fokus-Stil passend zur warmen Palette */
 :focus-visible {
-  outline: 2px solid var(--color-sage-500);
+  outline: 2px solid var(--color-terra-500);
   outline-offset: 2px;
 }
 
 ::selection {
-  background-color: var(--color-sage-200);
+  background-color: var(--color-sand-200);
+}
+
+/* Sanftes Einblenden für Tab-Panels (ServicesTabs u. a.) */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {

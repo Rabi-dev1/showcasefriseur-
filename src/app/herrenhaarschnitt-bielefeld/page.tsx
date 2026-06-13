@@ -8,6 +8,7 @@ import { BookButton, CallButton } from "@/components/cta";
 import type { Faq } from "@/lib/faqs";
 import { breadcrumbSchema, faqSchema } from "@/lib/schema";
 import { buildMetadata } from "@/lib/seo";
+import { site } from "@/lib/site";
 
 export const metadata: Metadata = buildMetadata({
   title: "Herrenhaarschnitt Bielefeld – präzise Schnitte & Bartpflege | HAARWERK",
@@ -88,7 +89,7 @@ export default function HerrenhaarschnittBielefeldPage() {
             merkt sich das.
           </p>
           <p className="mt-4 leading-relaxed text-warmgray-700">
-            Dazu kommt die Lage: Musterstraße 24, vier Minuten vom Jahnplatz.
+            Dazu kommt die Lage: {site.address.street}, vier Minuten vom Jahnplatz.
             Viele Kunden kommen in der Mittagspause aus den Büros der Innenstadt
             oder nach Feierabend – dienstags bis freitags haben wir bis 19 Uhr
             geöffnet. Mit Online-Termin bist du nach 45 Minuten wieder draußen,

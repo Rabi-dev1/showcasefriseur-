@@ -94,7 +94,8 @@ export default function Footer() {
 
         <div className="mt-12 flex flex-col items-center justify-between gap-4 border-t border-sand-200 pt-6 text-xs text-warmgray-500 sm:flex-row">
           <p>
-            © {new Date().getFullYear()} {site.name} Bielefeld · Demo-/Showcase-Website
+            © {new Date().getFullYear()} {site.name} · Friseursalon in{" "}
+            {site.address.city}
           </p>
           <nav aria-label="Rechtliches" className="flex gap-5">
             <Link href="/impressum" className="hover:text-terra-600">Impressum</Link>

@@ -7,6 +7,7 @@ import FaqAccordion from "@/components/FaqAccordion";
 import MapSection from "@/components/MapSection";
 import Testimonials from "@/components/Testimonials";
 import TeamGrid from "@/components/TeamGrid";
+import ServicesTabs from "@/components/ServicesTabs";
 import JsonLd from "@/components/JsonLd";
 import { BookButton, CallButton, WhatsAppButton } from "@/components/cta";
 import {
@@ -20,9 +21,9 @@ import {
   UsersIcon,
 } from "@/components/icons";
 import { homeFaqs } from "@/lib/faqs";
-import { featuredServices } from "@/lib/services";
 import { faqSchema } from "@/lib/schema";
 import { buildMetadata } from "@/lib/seo";
+import { site } from "@/lib/site";
 
 export const metadata: Metadata = buildMetadata({
   title: "HAARWERK – Premium Friseursalon in Bielefeld | Balayage, Schnitt & Farbe",
@@ -93,15 +94,31 @@ export default function HomePage() {
           </h1>
           <p className="mt-5 max-w-xl text-lg leading-relaxed text-warmgray-700">
             HAARWERK ist dein Wohlfühlort im Herzen von Bielefeld – nur wenige
-            Minuten vom Alten Markt entfernt. Balayage, Schnitt und Farbe, die
-            zu dir passen. Ohne Hektik, ohne Aufschwatzen.
+            Minuten vom Alten Markt entfernt. Warmes Licht, frisch gebrühter
+            Kaffee und Stylist:innen, die erst zuhören und dann zur Schere
+            greifen.
           </p>
           <div className="mt-8 flex max-w-md flex-col gap-3 sm:max-w-none sm:flex-row">
             <BookButton />
             <CallButton />
           </div>
+          <ul className="mt-6 flex flex-wrap gap-2.5 text-sm text-olive-900">
+            <li className="flex items-center gap-2 rounded-full bg-cream/80 px-4 py-2">
+              <CoffeeIcon className="h-4 w-4 text-terra-600" />
+              Kaffee aufs Haus
+            </li>
+            <li className="flex items-center gap-2 rounded-full bg-cream/80 px-4 py-2">
+              <HeartIcon className="h-4 w-4 text-terra-600" />
+              Beratung auf Augenhöhe
+            </li>
+            <li className="flex items-center gap-2 rounded-full bg-cream/80 px-4 py-2">
+              <MapPinIcon className="h-4 w-4 text-terra-600" />
+              Mitten in der Altstadt
+            </li>
+          </ul>
           <p className="mt-5 text-sm text-warmgray-500">
-            Heute geöffnet? Di–Fr 9–19 Uhr, Sa 9–16 Uhr · Musterstraße 24, Bielefeld
+            Di–Fr 9–19 Uhr, Sa 9–16 Uhr · {site.address.street},{" "}
+            {site.address.city}
           </p>
         </div>
       </section>
@@ -160,29 +177,15 @@ export default function HomePage() {
           </div>
           <Link
             href="/services"
-            className="inline-flex min-h-11 items-center gap-2 rounded-full border border-olive-700/25 px-5 py-2.5 text-sm font-medium text-olive-900 hover:bg-sage-100"
+            className="inline-flex min-h-11 items-center gap-2 rounded-full border border-terra-600/30 px-5 py-2.5 text-sm font-medium text-olive-900 hover:bg-sage-100"
           >
             Alle Preise ansehen
             <ArrowRightIcon className="h-4 w-4" />
           </Link>
         </div>
-        <ul className="mt-8 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4">
-          {featuredServices.map((service) => (
-            <li key={service.name}>
-              <Link
-                href={service.href}
-                className="flex h-full min-h-24 flex-col justify-between rounded-3xl bg-white/60 p-5 transition-colors hover:bg-sage-100"
-              >
-                <span className="font-display text-lg font-semibold leading-snug text-olive-900">
-                  {service.name}
-                </span>
-                <span className="mt-2 text-sm font-semibold text-terra-600">
-                  {service.price}
-                </span>
-              </Link>
-            </li>
-          ))}
-        </ul>
+        <div className="mt-8">
+          <ServicesTabs />
+        </div>
       </section>
 
       {/* 5. Team */}
@@ -258,7 +261,7 @@ export default function HomePage() {
             Mitten in Bielefeld – leicht zu erreichen
           </h2>
           <p className="mx-auto mt-3 max-w-2xl text-center text-warmgray-700">
-            Musterstraße 24, zwischen Altem Markt und Jahnplatz. Komm vorbei –
+            {site.address.street}, zwischen Altem Markt und Jahnplatz. Komm vorbei –
             wir freuen uns auf dich.
           </p>
           <div className="mt-10">

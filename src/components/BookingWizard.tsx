@@ -120,7 +120,7 @@ export default function BookingWizard() {
         <button
           type="button"
           onClick={reset}
-          className="mt-6 inline-flex min-h-12 items-center justify-center rounded-full border border-olive-700/30 px-7 py-3 font-medium text-olive-900 hover:bg-sand-100"
+          className="mt-6 inline-flex min-h-12 items-center justify-center rounded-full border border-terra-600/35 px-7 py-3 font-medium text-olive-900 hover:bg-sand-100"
         >
           Weitere Buchung testen
         </button>
@@ -140,7 +140,7 @@ export default function BookingWizard() {
                 i < step
                   ? "bg-sage-500 text-cream"
                   : i === step
-                    ? "bg-olive-700 text-cream"
+                    ? "bg-terra-600 text-cream"
                     : "bg-sand-200 text-warmgray-500"
               }`}
             >
@@ -175,8 +175,8 @@ export default function BookingWizard() {
                 }}
                 className={`flex min-h-14 items-center justify-between rounded-2xl border px-4 py-3 text-left transition-colors ${
                   service?.name === s.name
-                    ? "border-olive-700 bg-sage-100"
-                    : "border-sand-200 bg-white/60 hover:border-sage-300 hover:bg-sage-100/50"
+                    ? "border-terra-600 bg-terra-100/60"
+                    : "border-sand-200 bg-white/60 hover:border-sand-300 hover:bg-sand-100/70"
                 }`}
               >
                 <span>
@@ -207,8 +207,8 @@ export default function BookingWizard() {
                 }}
                 className={`flex min-h-16 items-center gap-3 rounded-2xl border px-4 py-3 text-left transition-colors ${
                   stylistId === m.id
-                    ? "border-olive-700 bg-sage-100"
-                    : "border-sand-200 bg-white/60 hover:border-sage-300 hover:bg-sage-100/50"
+                    ? "border-terra-600 bg-terra-100/60"
+                    : "border-sand-200 bg-white/60 hover:border-sand-300 hover:bg-sand-100/70"
                 }`}
               >
                 <span className="relative h-12 w-12 shrink-0 overflow-hidden rounded-full">
@@ -247,8 +247,8 @@ export default function BookingWizard() {
                   }}
                   className={`flex min-h-16 flex-col items-center justify-center rounded-2xl border py-2 transition-colors ${
                     isSelected
-                      ? "border-olive-700 bg-sage-100"
-                      : "border-sand-200 bg-white/60 hover:border-sage-300 hover:bg-sage-100/50"
+                      ? "border-terra-600 bg-terra-100/60"
+                      : "border-sand-200 bg-white/60 hover:border-sand-300 hover:bg-sand-100/70"
                   }`}
                 >
                   <span className="text-xs uppercase text-warmgray-500">
@@ -280,9 +280,9 @@ export default function BookingWizard() {
                 }}
                 className={`min-h-12 rounded-xl border text-sm font-medium transition-colors ${
                   time === slot.time
-                    ? "border-olive-700 bg-sage-100 text-olive-900"
+                    ? "border-terra-600 bg-terra-100/60 text-olive-900"
                     : slot.available
-                      ? "border-sand-200 bg-white/60 text-ink hover:border-sage-300 hover:bg-sage-100/50"
+                      ? "border-sand-200 bg-white/60 text-ink hover:border-sand-300 hover:bg-sand-100/70"
                       : "cursor-not-allowed border-transparent bg-sand-100 text-warmgray-300 line-through"
                 }`}
               >
@@ -333,7 +333,7 @@ export default function BookingWizard() {
           <button
             type="button"
             onClick={() => setConfirmed(true)}
-            className="mt-5 flex min-h-13 w-full items-center justify-center gap-2 rounded-full bg-olive-700 px-7 py-3.5 text-base font-medium text-cream transition-colors hover:bg-olive-900"
+            className="mt-5 flex min-h-13 w-full items-center justify-center gap-2 rounded-full bg-terra-600 px-7 py-3.5 text-base font-medium text-cream transition-colors hover:bg-terra-700"
           >
             <CheckIcon className="h-5 w-5" />
             Termin verbindlich anfragen

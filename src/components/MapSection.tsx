@@ -58,7 +58,7 @@ export default function MapSection() {
             href={mapsRouteUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="flex min-h-12 w-full items-center justify-center gap-2 rounded-full bg-olive-700 px-6 text-sm font-medium text-cream hover:bg-olive-900"
+            className="flex min-h-12 w-full items-center justify-center gap-2 rounded-full bg-terra-600 px-6 text-sm font-medium text-cream hover:bg-terra-700"
           >
             <MapPinIcon className="h-4 w-4" />
             Route planen
@@ -66,7 +66,7 @@ export default function MapSection() {
           <div className="grid grid-cols-2 gap-2.5">
             <a
               href={`tel:${site.phone}`}
-              className="flex min-h-12 items-center justify-center gap-2 rounded-full border border-olive-700/25 px-4 text-sm font-medium text-olive-900 hover:bg-sand-100"
+              className="flex min-h-12 items-center justify-center gap-2 rounded-full border border-terra-600/30 px-4 text-sm font-medium text-olive-900 hover:bg-sand-100"
             >
               <PhoneIcon className="h-4 w-4" />
               Anrufen

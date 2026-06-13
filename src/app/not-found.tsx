@@ -16,7 +16,7 @@ export default function NotFound() {
         <BookButton />
         <Link
           href="/"
-          className="inline-flex min-h-12 items-center justify-center rounded-full border border-olive-700/30 px-7 py-3.5 font-medium text-olive-900 hover:bg-sand-100"
+          className="inline-flex min-h-12 items-center justify-center rounded-full border border-terra-600/35 px-7 py-3.5 font-medium text-olive-900 hover:bg-sand-100"
         >
           Zur Startseite
         </Link>

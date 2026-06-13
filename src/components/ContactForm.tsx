@@ -215,7 +215,7 @@ export default function ContactForm() {
 
       <button
         type="submit"
-        className="flex min-h-13 w-full items-center justify-center rounded-full bg-olive-700 px-7 py-3.5 text-base font-medium text-cream transition-colors hover:bg-olive-900 sm:w-auto"
+        className="flex min-h-13 w-full items-center justify-center rounded-full bg-terra-600 px-7 py-3.5 text-base font-medium text-cream transition-colors hover:bg-terra-700 sm:w-auto"
       >
         Nachricht senden
       </button>

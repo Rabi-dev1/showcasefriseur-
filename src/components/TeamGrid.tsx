@@ -30,7 +30,7 @@ export default function TeamGrid({ withBio = false }: { withBio?: boolean }) {
             )}
             <Link
               href="/#termin"
-              className="mt-4 inline-flex min-h-11 items-center justify-center gap-2 rounded-full border border-olive-700/25 px-5 text-sm font-medium text-olive-900 transition-colors hover:bg-sage-100"
+              className="mt-4 inline-flex min-h-11 items-center justify-center gap-2 rounded-full border border-terra-600/30 px-5 text-sm font-medium text-olive-900 transition-colors hover:bg-sage-100"
             >
               <CalendarIcon className="h-4 w-4" />
               Bei {member.name.split(" ")[0]} buchen
